@@ -1,0 +1,8 @@
+{
+  "name": "微信公众号内容自动聚合器",
+  "description": "直接输出 50+ 微信公众号最新文章的标题、时间和链接，支持一键导出 CSV。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
